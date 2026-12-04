@@ -6,5 +6,6 @@ ORG:MACEL SELLIER
 TITLE:Saddle Motion Designer
 TEL;TYPE=CELL:+33627270999
 EMAIL;TYPE=WORK:atelier@macel.fr
-URL:https://macel-sellier.com
+URL;TYPE=WORK:https://macel-sellier.com
+URL;TYPE=HOME:https://www.saddlemotiondesigner.com/
 END:VCARD
